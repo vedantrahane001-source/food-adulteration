@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Food Adulteration Detection</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Food Adulteration Detection & Awareness</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#report">Report</a>
+      <a href="#detection">Detection</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>What is Food Adulteration?</h2>
+    <p>Food adulteration refers to the act of intentionally degrading the quality of food by adding harmful substances or removing vital elements. It can cause serious health issues and is a punishable offense.</p>
+  </section>
+
+  <section id="detection">
+    <h2>Common Detection Methods</h2>
+    <ul>
+      <li><strong>Milk:</strong> Add a few drops of iodine. Blue color indicates starch adulteration.</li>
+      <li><strong>Salt:</strong> Add a few drops of lemon juice. If it bubbles, it may have washing soda.</li>
+      <li><strong>Chili Powder:</strong> Add water. Brick powder settles at the bottom.</li>
+    </ul>
+
+    <h3>Try a Demo Detection</h3>
+    <label for="sample">Choose a food sample:</label>
+    <select id="sample">
+      <option value="">--Select--</option>
+      <option value="milk">Milk</option>
+      <option value="salt">Salt</option>
+      <option value="chili">Chili Powder</option>
+    </select>
+    <button onclick="detectAdulteration()">Detect</button>
+    <p id="result"></p>
+  </section>
+
+  <section id="report">
+    <h2>Report Adulteration</h2>
+    <form onsubmit="submitReport(event)">
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" required />
+
+      <label for="product">Product Name:</label>
+      <input type="text" id="product" required />
+
+      <label for="details">Description:</label>
+      <textarea id="details" rows="4" required></textarea>
+
+      <button type="submit">Submit Report</button>
+    </form>
+    <p id="report-msg"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Food Awareness Initiative</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
